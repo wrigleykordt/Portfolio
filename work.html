@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrigley Kordt - Work</title>
+    <link id="stylesheet" rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('DanMode') === 'true') {
+            document.getElementById('stylesheet').setAttribute('href', 'style-sd.css');
+        }
+    </script>
+</head>
+
+<body>
+    <section class="hero-banner">
+        <h1>THE WORK</h1>
+        <style>
+            .hero-banner {
+                background-image: url("images/thursday-night-still.png");
+                background-size: cover;
+                background-position: top center;
+                background-repeat: no-repeat;
+                min-height: 80vh;
+
+                padding: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+        </style>
+    </section>
+
+    <main style="padding: 2rem;">
+        <section class="work-banner" style="background-image: url(images/UMPD-Still.png); align-items: center;">
+            <h2 style="font-size: 4rem;">SKETCH</h2>
+        </section>
+        <section class="work-banner" style="background-image: url(images/UMPD-Still.png)">
+            <h2 style="font-size: 4rem;">BROADCAST</h2>
+        </section>
+        <section class="work-banner" style="background-image: url(images/UMPD-Still.png)">
+            <h2 style="font-size: 4rem;">PODCAST</h2>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

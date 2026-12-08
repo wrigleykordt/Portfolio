@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrigley Kordt - Page Unavailable</title>
+    <link id="stylesheet" rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('DanMode') === 'true') {
+            document.getElementById('stylesheet').setAttribute('href', 'style-sd.css');
+        }
+    </script>
+</head>
+
+<body>
+    <main class="center-screen">
+        <div>
+            <h2>This page isn't ready... yet.</h2>
+            <h2>Check back later!</h2>
+            <div class="button-container" style="padding: 2rem;">
+                <a href="/index.html" class="link-button">There's No Place Like Home!</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrigley Kordt - Home</title>
+    <link id="stylesheet" rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('DanMode') === 'true') {
+            document.getElementById('stylesheet').setAttribute('href', 'style-sd.css');
+        }
+    </script>
+</head>
+
+<body>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>WRIGLEY KORDT</h1>
+            <h2 style="text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.5);">Writer ○ Editor ○ Storyteller</h2>
+        </div>
+        <video class="hero-video" autoplay muted loop playsinline poster="hero-poster.jpg">
+            <source src="hero-video-bw.mp4" type="video/mp4">
+        </video>
+        <style>
+            .hero-banner {
+                padding: 200px;
+                /* text formatting */
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+        </style>
+    </section>
+
+    <main style="padding-top: 2rem;">
+        <section style="margin-bottom: 0.2rem; padding-bottom: 1rem;">
+            <div class="container-two-columns" style="padding-bottom: 1rem;">
+                <div class="column">
+                        <div id="about">
+                            <h2 style="margin-bottom: 24px; text-align: left;">WHO IS WRIGLEY KORDT?</h2>
+                            <p style="margin-bottom: 24px;">Wrigley Kordt is a filmmaker currently based in Chicago, IL. A recent graduate of the University of Miami, he's committed to creating stories as well as helping others tell theirs.</p>
+                            <div class="button-container">
+                                <a href="about.html" class="link-button">Learn More</a>
+                            </div>
+                        </div>
+                        <div id="contact">
+                            <h2 style="margin-bottom: 24px; text-align: left;">GET IN TOUCH</h2>
+                            <p style="margin-bottom: 12px;">Questions? Comments? Concerns? <a href="mailto:domefilmsproductions@gmail.com" class="link" target="_blank" rel="noopener noreferrer">Send an email!</a> </p>
+                            <p>Not an email person? Find Wrigley on
+                                <a href="https://www.linkedin.com/in/wrigley-kordt/" class="link" target="blank" rel="noopener noreferrer">LinkedIn</a>, 
+                                <a href="https://instagram.com/wrigleykordt/" class="link" target="blank" rel="noopener noreferrer">Instagram</a>, and 
+                                <a href="https://letterboxd.com/wrigleykordt/" class="link" target="blank" rel="noopener noreferrer">Letterboxd!</a>
+                            </p>
+                        </div>
+                </div>
+                <div class="column-centered">
+                    <img src="images/wrigley-kordt.jpg" style="width: auto; max-height: 70vh;">
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrigley Kordt - About</title>
+    <link id="stylesheet" rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('DanMode') === 'true') {
+            document.getElementById('stylesheet').setAttribute('href', 'style-sd.css');
+        }
+    </script>
+</head>
+
+<body>
+    <section class="hero-banner">
+        <h1>ABOUT</h1>
+        <style>
+            .hero-banner {
+                background-image: url("images/about-background-desat.jpg");
+                background-size: cover;
+                background-position: top center;
+                background-repeat: no-repeat;
+                min-height: 80vh;
+                padding: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+        </style>
+    </section>
+    <main style="padding: 2rem;">
+        <section id="About">
+            <h2 style="text-align: left; margin-bottom: 0.75rem;">Wrigley Kordt</h2>
+            <div class="container-two-columns">
+                <div id="about-text">
+                    <p style="margin-bottom: 0.5rem;">Wrigley is a writer, editor, and producer currently based in the heart of Chicago, IL. With experience in both film and journalism, he's a creative and versatile storyteller of both fiction and nonfiction.</p>
+                    <p style="margin-bottom: 0.5rem;">Wrigley graduated from the University of Miami in May 2026 with a B.S.C. in Broadcast Journalism and Motion Pictures (Screenwriting), as well as a minor in Political Science. During his time at the university, he was heavily involved in UMTV (Unviersity of Miami Television), serving as Station Manager, Special Projects Coordinator, and an Executive Producer of both Off the Wire, a sketch comedy show, and UMTV This Morning, a morning news program.</p>
+                    <p style="margin-bottom: 0.5rem;">Though he primarily works in comedy, Wrigley's film work draws from a wide variety of influences, including the directorial work of Wes Anderson, Jordan Peele, Alfred Hitchcock, the Coen brothers, François Truffaut, and Martin McDonagh.</p>
+                    <p style="margin-bottom: 0.5rem;">His accolades include...</p>
+                    <ul class="no-bullets">
+                        <li>Two <span class="highlight">College Television Awards (CTAs)</span> for work as a Writer and Producer</li>
+                        <li>A <span class="highlight">College Television Award (CTA) nomination</span> (winners announced in April 2027)</li>
+                        <li>A <span class="highlight">NATAS Suncoast Chapter Student Production Award</span> for 'Surviving the Storm'</li>
+                        <li>An <span class="highlight">Associated College Press (ACP) Best of Show Award</span> for 'Surviving the Storm'</li>
+                        <li>A <span class="highlight">Broadcast Education Association (BEA) Award of Excellence</span> for Micro-Documentary</li>
+                        <li>A Finalist for the <span class="highlight">Florida Association of Broadcast Journalists (FABJ) Award</span> for work as a Producer</li>
+                        <li>Two <span class="highlight">Rex Pompadur Awards</span> for Outstanding Service to UMTV</li>
+                        <li>A <span class="highlight">Robert Corley Groves Award</span> for Outstanding Achievement in Producing</li>
+                    </ul>
+                    <p style="margin-bottom: 0.5rem;">Wrigley, as evidenced by his name, is an avid Chicago Cubs fan.</p>
+                    <div class="button-container" style="padding-top: 2rem;">
+                        <a href="WrigleyKordt_Resume.pdf" class="link-button">View Resume</a>
+                    </div>
+                    <div class="button-container" style="padding-top: 2rem;">
+                        <a href="contact.html" class="link-button">Get in Touch</a>
+                    </div>
+                </div>
+                <div id="about-image" class="column-centered">
+                    <img src="images/award-photo.jpg">
+                </div>
+            </div>
+            <div id="about-text">
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

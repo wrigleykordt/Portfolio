@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Establishing Shot - A Movie Podcast</title>
+    <link id="stylesheet" rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('DanMode') === 'true') {
+            document.getElementById('stylesheet').setAttribute('href', 'style-sd.css');
+        }
+    </script>
+</head>
+
+<body>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ESTABLISHING SHOT</h1>
+            <h2 style="text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.5);">A Movie Podcast</h2>
+        </div>
+        <video class="hero-video" autoplay muted loop playsinline poster="hero-poster.jpg">
+            <source src="podcast-intro.mp4" type="video/mp4">
+        </video>
+        <style>
+            .hero-banner {
+                padding: 200px;
+                /* text formatting */
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+        </style>
+    </section>
+    <main style="padding: 2rem;">
+        <div class="container-two-columns">
+            <div class="column">
+                <div class="button-container">
+                    <a href="https://www.youtube.com/@establishingshotpodcast" target="_blank" rel="noopener" class="link-button youtube" style="align-content: left;">Watch on YouTube</a>
+                </div>
+            </div>
+            <div class="column">
+                <div class="button-container">
+                    <a href="https://open.spotify.com/show/2hG5Mtmyf7HKCWyXyxUMPy?si=ce4bca6b2be348f4" target="_blank" rel="noopener" class="link-button spotify">Listen on Spotify</a>
+                </div>
+            </div>
+        </div>
+        <div id="about">
+            <h3 style="text-align: left;">About the Show</h3>
+            <p style="max-width: 1000px;">Establishing Shot is a weekly conversation about the biggest and best movies in theaters today. Hosts Nick Giannakopoulos, Gabe Lovell, and Wrigley Kordt discuss what works, what doesn't, and how the movies of today fit into the greater film canon.</p>
+        </div>
+        <div id="latest-episode">
+            <h3 style="margin-bottom: 24px;">Latest Video</h3>
+                <div class="video-item">
+                    <iframe
+                        src="https://www.youtube.com/embed/?list=UUXdeKsKbSV80xPMs0HDyUXQ"
+                        title="Latest Video"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                </iframe>
+                </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrigley Kordt - Contact</title>
+    <link id="stylesheet" rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('DanMode') === 'true') {
+            document.getElementById('stylesheet').setAttribute('href', 'style-sd.css');
+        }
+    </script>
+</head>
+
+<body>
+    <section class="hero-banner">
+        <h1>CONTACT</h1>
+        <style>
+            .hero-banner {
+                background-image: url("images/contact-background.png");
+                background-size: cover;
+                background-position: top center;
+                background-repeat: no-repeat;
+                min-height: 80vh;
+
+                padding: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+        </style>
+    </section>
+
+    <main style="padding: 2rem;">
+        <section id="contact">
+            <h2 style="text-align: left; margin-bottom: 1rem;">Get in Touch!</h2>
+            <p style="margin-bottom: 0.5rem;">For specific inquiries, including work/collaboration opportunities, please reach out via <a href="mailto:domefilmsproductions@gmail.com" class="link" target="_blank" rel="noopener noreferrer">email</a>.</p>
+            <p style="margin-bottom: 0.5rem;">Otherwise, Wrigley can be found on...</p>
+            <ul class="no-bullets">
+                <li><a href="https://www.linkedin.com/in/wrigley-kordt/" class="link" target="blank" rel="noopener noreferrer">LinkedIn</a></li>
+                <li><a href="https://instagram.com/wrigleykordt/" class="link" target="blank" rel="noopener noreferrer">Instagram</a></li>
+                <li>and <a href="https://letterboxd.com/wrigleykordt/" class="link" target="blank" rel="noopener noreferrer">Letterboxd!</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

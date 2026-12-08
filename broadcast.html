@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wrigley Kordt - Broadcast</title>
+    <link id="stylesheet" rel="stylesheet" href="style.css">
+    <script>
+        if (localStorage.getItem('DanMode') === 'true') {
+            document.getElementById('stylesheet').setAttribute('href', 'style-sd.css');
+        }
+    </script>
+</head>
+
+<body>
+
+    <section class="hero-banner">
+        <h1>BROADCAST PRODUCTION</h1>
+        <style>
+            .hero-banner {
+                background-image: url("images/FMB-Still-3.png");
+                background-size: cover;
+                background-position: top center;
+                background-repeat: no-repeat;
+                min-height: 80vh;
+
+                padding: 40px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+        </style>
+    </section>
+
+    <section id="grid-container">
+        <div class="alternating-grid">
+            <div class="item video-item" style="max-height:70vh;">
+                <iframe
+                    src="https://youtube.com/embed/5gECTLbxtks"
+                    title="Stronger than the Storm"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div class="item video-caption" style="text-align: center;">
+                <h2 style="margin-bottom: 0.6rem;">Stronger Than the Storm</h2>
+                <p style="margin-bottom: 0.4rem;">Produced by Wrigley Kordt</p>
+                <p style="margin-bottom: 0.4rem;">An exploration of the continued rebuilding efforts by the people of Fort Myers Beach three years after Hurricane Ian (first aired 12/02/2025).</p>
+                <p style="margin-bottom: 0.25rem;">Accolades:</p>
+                <p style="margin-bottom: 0.25rem;">2026 NATAS Student Production Award</p>
+                <p style="margin-bottom: 0.25rem;">College Television Award (CTA) Nomination as part of UMTV's <i>Hometown Heroes</i> Special Presentation.</p>
+                <p style="margin-bottom: 0.4rem;">Associated College Press (ACP) Best of Show Fall 2026 Conference - Broadcast Feature (Sixth Place) </p>
+            </div>
+
+            <div class="item video-item">
+                <iframe
+                src="https://player.vimeo.com/video/1179729192?h=5ab776b963"
+                frameborder="0"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowfullscreen>
+                </iframe>
+            </div>
+            <div class="item video-caption" style="text-align: center;">
+                <h2 style="margin-bottom: 0.6rem;">Off the Wire: The Musical!</h2>
+                <p style="margin-bottom: 0.4rem;">Produced by Wrigley Kordt, Jack Gonzalez, and Gio Alonso</p>
+                <p style="margin-bottom: 0.4rem;">A live-broadcast musical-themed episode of UMTV's <i>Off the Wire</i>, featuring nearly an hour of original live and pre-taped sketches (aired 04/02/2026).</p>
+            </div>
+
+            <div class="item video-item">
+                <iframe
+                src="https://player.vimeo.com/video/1180959073"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowfullscreen>
+                </iframe>
+            </div>
+            <div class="item video-caption" style="text-align: center;">
+                <h2 style="margin-bottom: 0.6rem;">UMTV This Morning 2026</h2>
+                <p style="margin-bottom: 0.4rem;">Produced by Wrigley Kordt and Delanie Haddad</p>
+                <p style="margin-bottom: 0.4rem;">A 90-minute live morning news special. Features an interview with Coral Gables Mayor Vince Lago, sports and entertainment segments, music from Molotov Mocktails, and more (aired 04/08/2026).</p>
+            </div>
+
+            <div class="item video-item">
+                <iframe
+                src="https://player.vimeo.com/video/1126327165?h=c30a4fd4bd"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowfullscreen>
+                </iframe>
+            </div>
+            <div class="item video-caption" style="text-align: center;">
+                <h2 style="margin-bottom: 0.6rem;">Off the Wire GameDay</h2>
+                <p style="margin-bottom: 0.4rem;">Produced by Wrigley Kordt, Johnny Mustion, and Gio Alonso</p>
+                <p style="margin-bottom: 0.4rem;">A parody of ESPN's <i>College GameDay</i>, featuring a two-camera live setup, instant replay, and original sketches from the <i>Off the Wire</i> team, all filmed in front of a live studio audience (aired 10/09/2025).</p>
+            </div>
+
+            <div class="item video-item">
+                <iframe
+                src="https://player.vimeo.com/video/1077711426?h=94c3b5c520"
+                allow="autoplay; fullscreen; picture-in-picture"
+                allowfullscreen>
+                </iframe>
+            </div>
+            <div class="item video-caption" style="text-align: center;">
+                <h2 style="margin-bottom: 0.6rem;">UMTV This Morning Centennial Special (2025)</h2>
+                <p style="margin-bottom: 0.4rem;">Produced by Wrigley Kordt and Shea McDonald</p>
+                <p style="margin-bottom: 0.4rem;">A celebration of 100 years of the University of Miami, anchored live from the heart of campus. Features four distinct live anchor setups, an interview with University of Miami President Joe Echavarria, and live music from Amplidyne (aired 04/11/2025).</p>
+            </div>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
