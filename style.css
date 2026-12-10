@@ -11,25 +11,25 @@
     /* #region Oswald*/
 @font-face {
      font-family: 'Oswald';
-    src: url('fonts/oswald/oswald-regular.ttf') format('truetype');
+    src: url('fonts/Oswald/Oswald-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family:'Oswald';
-    src: url('fonts/oswald/Oswald-Bold.ttf') format('truetype');
+    src: url('fonts/Oswald/Oswald-Bold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
 }
 @font-face {
     font-family: 'Oswald';
-    src: url('fonts/oswald/Oswald-Medium.ttf') format('truetype');
+    src: url('fonts/Oswald/Oswald-Medium.ttf') format('truetype');
     font-weight: medium;
     font-style: normal;
 }
 @font-face {
     font-family: 'Oswald';
-    src: url('fonts/oswald/Oswald-Light.ttf') format('truetype');
+    src: url('fonts/Oswald/Oswald-Light.ttf') format('truetype');
     font-weight: light;
     font-style: normal;
 }
