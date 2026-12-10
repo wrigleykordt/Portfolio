@@ -11,25 +11,25 @@
     /* #region Oswald*/
 @font-face {
      font-family: 'Oswald';
-    src: url('fonts/Oswald/Oswald-Regular.ttf') format('truetype');
+    src: url('Fonts/Oswald/Oswald-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family:'Oswald';
-    src: url('fonts/Oswald/Oswald-Bold.ttf') format('truetype');
+    src: url('Fonts/Oswald/Oswald-Bold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
 }
 @font-face {
     font-family: 'Oswald';
-    src: url('fonts/Oswald/Oswald-Medium.ttf') format('truetype');
+    src: url('Fonts/Oswald/Oswald-Medium.ttf') format('truetype');
     font-weight: medium;
     font-style: normal;
 }
 @font-face {
     font-family: 'Oswald';
-    src: url('fonts/Oswald/Oswald-Light.ttf') format('truetype');
+    src: url('Fonts/Oswald/Oswald-Light.ttf') format('truetype');
     font-weight: light;
     font-style: normal;
 }
@@ -37,86 +37,86 @@
     /* #region Lato*/
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-Light.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-Light.ttf') format('truetype');
     font-weight: light;
     font-style: normal;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-LightItalic.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-LightItalic.ttf') format('truetype');
     font-weight: light;
     font-style: italic;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-Thin.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-Thin.ttf') format('truetype');
     font-weight: thin;
     font-style: normal;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-ThinItalic.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-ThinItalic.ttf') format('truetype');
     font-weight: thin;
     font-style: italic;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-Regular.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-Italic.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-Italic.ttf') format('truetype');
     font-weight: normal;
     font-style: italic;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-Bold.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-Bold.ttf') format('truetype');
     font-weight: bold;
     font-style: normal;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-BoldItalic.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-BoldItalic.ttf') format('truetype');
     font-weight: bold;
     font-style: italic;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-Black.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-Black.ttf') format('truetype');
     font-weight: bolder;
     font-style: normal;
 }
 @font-face {
     font-family: 'Lato';
-    src: url('fonts/Lato/Lato-BlackItalic.ttf') format('truetype');
+    src: url('Fonts/Lato/Lato-BlackItalic.ttf') format('truetype');
     font-weight: bolder;
     font-style: italic;
 }
     /* #endregion*/
 @font-face {
     font-family: 'Notable';
-    src: url('fonts/notable/notable-regular.ttf') format('truetype');
+    src: url('Fonts/notable/notable-regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Humanist';
-    src: url('fonts/Humanist/Humanist-521-ExtraBold.otf') format('opentype');
+    src: url('Fonts/Humanist/Humanist-521-ExtraBold.otf') format('opentype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'AlfaSlabOne';
-    src: url('fonts/AlfaSlabOne/AlfaSlabOne-Regular.ttf') format('truetype');
+    src: url('Fonts/AlfaSlabOne/AlfaSlabOne-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }
 @font-face {
     font-family: 'Yellowtail';
-    src: url('fonts/Yellowtail/Yellowtail-Regular.ttf') format('truetype');
+    src: url('Fonts/Yellowtail/Yellowtail-Regular.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
 }

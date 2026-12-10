@@ -37,18 +37,18 @@ document.addEventListener("DOMContentLoaded", () => {
                 <a id="SteelyDan" class="link-button">Try Clicking This!</a>
             <audio id="audio-player"></audio>
             <ul id="playlist" hidden>
-                <li data-src="music/BabylonSisters.wav">Babylon Sisters</li>
-                <li data-src="music/HeyNineteen.wav">Hey Nineteen</li>
-                <li data-src="music/GlamourProfession.wav">Glamour Profession</li>
-                <li data-src="music/Gaucho.wav">Gaucho</li>
-                <li data-src="music/TimeOutOfMind.wav">Time Out of Mind</li>
-                <li data-src="music/MyRival.wav">My Rival</li>
-                <li data-src="music/DoItAgain.wav">Do It Again</li>
-                <li data-src="music/TheFez.wav">The Fez</li>
-                <li data-src="music/ChainLightning.wav">Chain Lightning</li>
-                <li data-src="music/BlackCow.wav">Black Cow</li>
-                <li data-src="music/DeaconBlues.wav">Deacon Blues</li>
-                <li data-src="music/Josie.wav">Josie</li>
+                <li data-src="Music/BabylonSisters.wav">Babylon Sisters</li>
+                <li data-src="Music/HeyNineteen.wav">Hey Nineteen</li>
+                <li data-src="Music/GlamourProfession.wav">Glamour Profession</li>
+                <li data-src="Music/Gaucho.wav">Gaucho</li>
+                <li data-src="Music/TimeOutOfMind.wav">Time Out of Mind</li>
+                <li data-src="Music/MyRival.wav">My Rival</li>
+                <li data-src="Music/DoItAgain.wav">Do It Again</li>
+                <li data-src="Music/TheFez.wav">The Fez</li>
+                <li data-src="Music/ChainLightning.wav">Chain Lightning</li>
+                <li data-src="Music/BlackCow.wav">Black Cow</li>
+                <li data-src="Music/DeaconBlues.wav">Deacon Blues</li>
+                <li data-src="Music/Josie.wav">Josie</li>
             </ul>
             </div>
         </section>
